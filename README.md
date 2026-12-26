@@ -2,7 +2,6 @@
 
 Location: Florida
 Email: ruben.dgz.2008@gmail.com
-Phone: +1 407-288-2194
 
 🚀 Professional Summary
 
