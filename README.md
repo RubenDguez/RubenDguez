@@ -70,4 +70,4 @@ I’m eager to apply my skills and expertise to forward-looking organizations wh
 
 📫 How to Reach Me
 
-Feel free to reach out via email or give me a call at +1 407-288-2194. Let’s explore how we can collaborate on exciting projects!
+Feel free to reach out via email. Let’s explore how we can collaborate on exciting projects!
